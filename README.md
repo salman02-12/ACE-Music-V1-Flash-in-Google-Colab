@@ -2,7 +2,7 @@
 
 This repository provides a ready-to-use Google Colab notebook for running **ACE Music V1 Flash** powered by ComfyUI. Using the all-in-one `ace_music_v1_flash_int8_convrot.safetensors` checkpoint (6.92 GB) optimized for free 15 GB T4 GPUs, you can generate complete vocal songs across **30 languages** or pure **instrumental tracks** up to 600 seconds long in just 15 steps—complete with inline audio playback and automatic MP3, FLAC, or Opus downloads.
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=NnWrwzJtqBs)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1RT--TVAtzeVuvhhgFI4e4bXSPu9VKeLr?usp=sharing)
 
